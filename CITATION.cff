@@ -8,8 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
 abstract: "A plain-language introduction to a research paper on a first-order tie-break for the Madelung filling order on the round four-sphere. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim. Version 1.0.3 corrects four statements of version 1.0.2."
-version: "1.0.3"
-date-released: "2026-12-04"
+version: "1.0.4"
+date-released: "2026-12-08"
 doi: "10.5281/zenodo.24577130"
 repository-code: "https://github.com/mik-tf/madelung-tie-break-intro"
 license: CC-BY-4.0

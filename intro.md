@@ -2,7 +2,7 @@
 title: 'Who goes first when two levels tie? `\\[1.2ex]\large\itshape`{=latex} Introductory text to A first-order Madelung tie-break on the round four-sphere: Kelvin parity, convex order and the Thomas-Fermi field'
 description: "An introduction, without needing equations, to the second half of the Madelung rule (among levels with the same n+l, the lower n fills first): what a model of the periodic table explains about that order and where the explanation stops. Version 1.0.3 corrects four statements of version 1.0.2."
 author: "Michaël Perreault"
-date: "2026-12-04"
+date: "2026-12-08"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -17,12 +17,6 @@ DOI of this text: [doi:10.5281/zenodo.24577130](https://doi.org/10.5281/zenodo.2
 This is an introductory text to the research paper *A first-order Madelung tie-break on the round four-sphere: Kelvin parity, convex order and the Thomas-Fermi field* [Per26], by the same author. The paper has the proofs and the full computations. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed.
 
 One caution comes first, because the paper itself puts it first. This is about a **model**. It shows why a neat piece of mathematics in a well-known model of the periodic table puts two levels in a certain order. It does not derive real atoms.
-
-# Correction (v1.0.3) {#correction}
-
-Version 1.0.2 made four statements that were not right, and this version corrects them. First, it said that inside a group the level with the largest $l$ has the least weight near the poles, and the level with the smallest $l$ the most. That holds only on average. The simple comparison of weights fails, as the section "Why a simple comparison is not enough" already said, and what the paper proves is a statement about averages. This text now says "on average". Second, it called Theorems 1 and 2 the main results of the paper. They are its first two results. The tie-break itself is Theorem 3, which rests on them. Third, it gave "the deepest dip" as about $0.004$ and then named a second dip of about $0.017$, which is deeper. Both numbers were right. The sentence now gives each dip at its deepest, for its own pair of levels. Fourth, it said that the Madelung rule is known to fail for very heavy atoms. The work cited there [BFHS25] is about the limit of very large atoms, treated with all their electrons. It is not a statement about the known heavy elements, and this text now says so.
-
-This text was checked again against version 1.1.2 of the paper. That version corrects six statements of the paper about its logs, commands and scripts, and none of them was repeated here. No result reported here changes. Apart from these corrections, small edits of phrasing and the month added to the Use of AI line, nothing changed.
 
 # A rule with two halves
 
@@ -73,9 +67,9 @@ A natural real field to test is the **Thomas-Fermi** field, the classical statis
 
 Instead, the paper does a direct computation. For the Thomas-Fermi field, relative to the nearest Tietz field (one fitted scale), it computes the first-order shifts of the levels of a group and compares them. With **interval arithmetic**, a way of computing in which every number is carried with a rigorous error band, it certifies that the order is smaller $n$ first in every group up to $N = 17$ (Corollary 4). The smallest certified margin is $0.00685$, at $N = 17$. Every known element lies in the groups with $N \le 8$. The result is robust, by estimate, for a range of the fitted scale between $0.40$ and $0.65$ for $N \le 8$. For $N$ from 18 to 30 the estimates are positive too, but they are not certified.
 
-A second check goes beyond first order. It follows the levels step by step along the whole path from the Tietz field to the Thomas-Fermi field, for the groups up to $N = 12$, and finds no crossing inside a group (Proposition 5). This is **computed** in ordinary computer arithmetic, at 68 points along the path, and it is not a proof. At the Thomas-Fermi end, the groups $N = 11$ and $N = 12$ already overlap each other, so the paper only claims the order inside a group, not between groups.
-
 ![What is established for the groups N. For the Thomas-Fermi field, the first-order splitting, smaller n first, is certified up to N = 17, and checked by numbers along the whole path up to N = 12. Every known element lies in the groups up to N = 8.](figures/intro_fig4_coverage.png){width=85%}
+
+A second check goes beyond first order. It follows the levels step by step along the whole path from the Tietz field to the Thomas-Fermi field, for the groups up to $N = 12$, and finds no crossing inside a group (Proposition 5). This is **computed** in ordinary computer arithmetic, at 68 points along the path, and it is not a proof. At the Thomas-Fermi end, the groups $N = 11$ and $N = 12$ already overlap each other, so the paper only claims the order inside a group, not between groups.
 
 # What was checked and how
 
@@ -124,3 +118,9 @@ DOI: [doi:10.5281/zenodo.24533673](https://doi.org/10.5281/zenodo.24533673)
 [Per26] M. Perreault, *A first-order Madelung tie-break on the round four-sphere: Kelvin parity, convex order and the Thomas-Fermi field*, 2026, Zenodo. [doi:10.5281/zenodo.24533673](https://doi.org/10.5281/zenodo.24533673).
 
 [Per26a] M. Perreault, *The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere*, 2026, Zenodo. [doi:10.5281/zenodo.24522163](https://doi.org/10.5281/zenodo.24522163).
+
+# Correction (v1.0.3) {#correction}
+
+Version 1.0.2 made four statements that were not right, and this version corrects them. First, it said that inside a group the level with the largest $l$ has the least weight near the poles, and the level with the smallest $l$ the most. That holds only on average. The simple comparison of weights fails, as the section "Why a simple comparison is not enough" already said, and what the paper proves is a statement about averages. This text now says "on average". Second, it called Theorems 1 and 2 the main results of the paper. They are its first two results. The tie-break itself is Theorem 3, which rests on them. Third, it gave "the deepest dip" as about $0.004$ and then named a second dip of about $0.017$, which is deeper. Both numbers were right. The sentence now gives each dip at its deepest, for its own pair of levels. Fourth, it said that the Madelung rule is known to fail for very heavy atoms. The work cited there [BFHS25] is about the limit of very large atoms, treated with all their electrons. It is not a statement about the known heavy elements, and this text now says so.
+
+This text was checked again against version 1.1.2 of the paper. That version corrects six statements of the paper about its logs, commands and scripts, and none of them was repeated here. No result reported here changes. Apart from these corrections, small edits of phrasing and the month added to the Use of AI line, nothing changed.
